@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Exam3</string>
+
+
+    <!-- on boarding screen01 -->
+    <string name="onboard1_title">Welcome to Mimi Days!</string>
+    <string name="onboard1_para">Track your moods, \nunderstand your patterns, \nand feel your best \nevery day.</string>
+    <string name="next_button1">Next</string>
+
+    <!-- on boarding screen02 -->
+    <string name="onboard2_title">Stay Mindful</string>
+    <string name="onboard2_para">Practice mindfulness and build habits that uplift your mental well-being.</string>
+    <string name="next_button2">Next</string>
+    <string name="back_button1">Back</string>
+
+    <!-- sign up -->
+    <string name="signUp_title">Sign Up</string>
+    <string name="sutext1">Already have an account? Log in</string>
+    <string name="sutext2">Username</string>
+    <string name="sutext3">Email</string>
+    <string name="sutext4">Password</string>
+    <string name="signup_button">Sign Up</string>
+
+    <!-- sign in -->
+    <string name="back">Back</string>
+    <string name="logIn_title">Log In</string>
+    <string name="login_text">Don’t have an account? Sign up here</string>
+    <string name="ltext1">Email</string>
+    <string name="ltext2">Password</string>
+    <string name="login_button">Log In</string>
+
+    <!-- sign up / sign in -->
+    <string name="sstext1">Join us to save your progress and get the best experience!</string>
+    <string name="ssbutton1">Sign Up</string>
+    <string name="ssbutton2">Log In</string>
+    <string name="sstext2">We respect your privacy and data.</string>
+
+    <!-- get started -->
+    <string name="gstext1">Welcome</string>
+    <string name="gstext2">Your smart companion to manage tasks, stay productive, and reach your goals faster!</string>
+    <string name="getstarted_button">Get Started</string>
+
+    <!-- Home -->
+    <string name="htext1">Stay Hydrated and Keep Your Mood Bright! 💖</string>
+    <string name="htext2">Today Habit Progress</string>
+    <string name="htext3">0% completed</string>
+    <string name="htext4">Log your mood</string>
+    <string name="htext5">Hydration Reminders</string>
+    <string name="htext6">View Habits</string>
+
+    <!-- Log your mood screen -->
+    <string name="lmtext1">Log Your Mood 😊</string>
+    <string name="lmtext2">Save Mood</string>
+
+    <!-- Hydration reminder screen -->
+    <string name="hrtext1">💧 Hydration Reminder</string>
+    <string name="hrtext2">Remind me every (minutes):</string>
+    <string name="hrtext3">Or set a specific time:</string>
+
+    <!-- Habit tracker screen -->
+    <string name="httext1">Today Habits</string>
+    <string name="httext2">Completion: 0%</string>
+
+    <!-- profile -->
+    <string name="ptext1">Username</string>
+    <string name="ptext2">email@example.com</string>
+    <string name="ptext3">Settings</string>
+    <string name="ptext4">View Mood History</string>
+    <string name="ptext5">Habit List</string>
+
+    <!-- Edit profile -->
+    <string name="pptext1">Enter username</string>
+
+
+</resources>

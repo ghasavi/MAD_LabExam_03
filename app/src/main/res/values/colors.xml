@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- res/values/colors.xml -->
+
+    <!-- Primary Palette -->
+    <color name="colorPrimary">#708993</color> <!-- soft gray-blue -->
+    <color name="colorSecondary">#1B3C53</color> <!-- rich, dark blue -->
+    <color name="colorAccent">#5A9690</color> <!-- grayish-green-blue -->
+
+    <!-- Neutral Shades -->
+    <color name="textPrimary">#1C1C1C</color> <!-- deep gray -->
+    <color name="textSecondary">#4D4D4D</color> <!-- medium gray -->
+    <color name="textHint">#9E9E9E</color> <!-- light gray -->
+
+    <!-- Utility Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="error">#E53935</color>
+    <color name="success">#43A047</color>
+
+</resources>

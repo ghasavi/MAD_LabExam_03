@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/outline_add_home_24"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_mood_journal"
+        android:icon="@drawable/outline_list_24"
+        android:title="Mood log" />
+
+    <item
+        android:id="@+id/nav_habit_tracker"
+        android:icon="@drawable/outline_checklist_24"
+        android:title="Habit Track" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/outline_account_circle_24"
+        android:title="Profile" />
+
+</menu>
